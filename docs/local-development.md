@@ -23,8 +23,7 @@ You do **not** need to build the package to develop locally. The package's `expo
 {
   ".": {
     "source": "./src/index.ts",
-    "import": "./dist/index.js",
-    "require": "./dist/index.cjs"
+    "default": "./dist/index.js"
   }
 }
 ```
@@ -51,7 +50,7 @@ apps/
 pnpm build:packages
 ```
 
-This produces `dist/` with ESM (`.js`), CommonJS (`.cjs`), and TypeScript declarations (`.d.ts`).
+This produces `dist/` with ESM (`.js`) and TypeScript declarations (`.d.ts`).
 
 ### Run tests
 

@@ -51,7 +51,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        sanity-version: ['3.x', '4.x', '5.x']
+        sanity-version: ['6.27.0', '7.x']
       fail-fast: false
     steps:
       - name: Checkout
