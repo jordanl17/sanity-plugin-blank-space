@@ -6,12 +6,10 @@ paths:
 
 # Package Exports & Build
 
-Each publishable package's exports map requires: `source`, `import`, `require`, `default`, and `./package.json`.
+Each publishable package's exports map requires: `source`, `default`, and `./package.json`. Packages are ESM only: no `require` condition, `main` or `module`. `pkg-utils build` rewrites the map to this shape.
 
 - `source` - raw TypeScript entry for local dev
-- `import` - ESM build output
-- `require` - CJS build output
-- `default` - fallback (same as `import`)
+- `default` - ESM build output
 
 Also required: `sideEffects: false` and `publishConfig.exports` (mirrors `exports` without `source`).
 
